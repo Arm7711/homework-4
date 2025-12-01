@@ -1,0 +1,47 @@
+[
+  {
+    "id": "019aca67-eefc-7787-a0f1-85b73484f4e0",
+    "username": "username",
+    "email": "email@email.com",
+    "password": "2c63dbdca53ca249644b5b7ba4eebf14",
+    "address": "24/7 str. new yourk, bangladesh",
+    "createdAt": "2025-11-28T12:20:00.381Z",
+    "updatedAt": "2025-11-28T12:20:00.383Z"
+  },
+  {
+    "id": "019ad52b-1731-7401-9521-79df8a3a25b3",
+    "username": "username1",
+    "email": "email1@email.com",
+    "password": "2c63dbdca53ca249644b5b7ba4eebf14",
+    "address": "26/2",
+    "createdAt": "2025-11-30T14:29:22.354Z",
+    "updatedAt": "2025-11-30T14:29:22.354Z"
+  },
+  {
+    "id": "019ad564-454b-7639-9aab-2b48198bd487",
+    "username": "test",
+    "email": "armgrig789@gmail.com",
+    "password": "2c63dbdca53ca249644b5b7ba4eebf14",
+    "address": "08/09",
+    "createdAt": "2025-11-30T15:31:49.708Z",
+    "updatedAt": "2025-11-30T15:31:49.708Z"
+  },
+  {
+    "id": "019ad68d-7077-75bf-8618-94bcdc34fb74",
+    "username": "test",
+    "email": "gol@gol.mail",
+    "password": "2c63dbdca53ca249644b5b7ba4eebf14",
+    "address": "2401",
+    "createdAt": "2025-11-30T20:56:24.952Z",
+    "updatedAt": "2025-11-30T20:56:24.952Z"
+  },
+  {
+    "id": "019ad68e-afb4-76b2-983e-7c5669e80a85",
+    "username": "1234",
+    "email": "armo@gmail.com",
+    "password": "2c63dbdca53ca249644b5b7ba4eebf14",
+    "address": "2407",
+    "createdAt": "2025-11-30T20:57:46.678Z",
+    "updatedAt": "2025-11-30T20:57:46.678Z"
+  }
+]

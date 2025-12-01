@@ -1,0 +1,183 @@
+$path: '../webFonts/';
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Black.eot');
+    src: url('#{$path}Rubik-Black.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Black.woff2') format('woff2'),
+        url('#{$path}Rubik-Black.woff') format('woff'),
+        url('#{$path}Rubik-Black.ttf') format('truetype'),
+        url('#{$path}Rubik-Black.svg#Rubik-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Light.eot');
+    src: url('#{$path}Rubik-Light.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Light.woff2') format('woff2'),
+        url('#{$path}Rubik-Light.woff') format('woff'),
+        url('#{$path}Rubik-Light.ttf') format('truetype'),
+        url('#{$path}Rubik-Light.svg#Rubik-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Bold.eot');
+    src: url('#{$path}Rubik-Bold.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Bold.woff2') format('woff2'),
+        url('#{$path}Rubik-Bold.woff') format('woff'),
+        url('#{$path}Rubik-Bold.ttf') format('truetype'),
+        url('#{$path}Rubik-Bold.svg#Rubik-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Medium.eot');
+    src: url('#{$path}Rubik-Medium.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Medium.woff2') format('woff2'),
+        url('#{$path}Rubik-Medium.woff') format('woff'),
+        url('#{$path}Rubik-Medium.ttf') format('truetype'),
+        url('#{$path}Rubik-Medium.svg#Rubik-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-SemiBoldItalic.eot');
+    src: url('#{$path}Rubik-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-SemiBoldItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-SemiBoldItalic.woff') format('woff'),
+        url('#{$path}Rubik-SemiBoldItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-SemiBoldItalic.svg#Rubik-SemiBoldItalic') format('svg');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-LightItalic.eot');
+    src: url('#{$path}Rubik-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-LightItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-LightItalic.woff') format('woff'),
+        url('#{$path}Rubik-LightItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-LightItalic.svg#Rubik-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-BlackItalic.eot');
+    src: url('#{$path}Rubik-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-BlackItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-BlackItalic.woff') format('woff'),
+        url('#{$path}Rubik-BlackItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-BlackItalic.svg#Rubik-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Italic.eot');
+    src: url('#{$path}Rubik-Italic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Italic.woff2') format('woff2'),
+        url('#{$path}Rubik-Italic.woff') format('woff'),
+        url('#{$path}Rubik-Italic.ttf') format('truetype'),
+        url('#{$path}Rubik-Italic.svg#Rubik-Italic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-ExtraBold.eot');
+    src: url('#{$path}Rubik-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-ExtraBold.woff2') format('woff2'),
+        url('#{$path}Rubik-ExtraBold.woff') format('woff'),
+        url('#{$path}Rubik-ExtraBold.ttf') format('truetype'),
+        url('#{$path}Rubik-ExtraBold.svg#Rubik-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-MediumItalic.eot');
+    src: url('#{$path}Rubik-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-MediumItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-MediumItalic.woff') format('woff'),
+        url('#{$path}Rubik-MediumItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-MediumItalic.svg#Rubik-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-BoldItalic.eot');
+    src: url('#{$path}Rubik-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-BoldItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-BoldItalic.woff') format('woff'),
+        url('#{$path}Rubik-BoldItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-BoldItalic.svg#Rubik-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-SemiBold.eot');
+    src: url('#{$path}Rubik-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-SemiBold.woff2') format('woff2'),
+        url('#{$path}Rubik-SemiBold.woff') format('woff'),
+        url('#{$path}Rubik-SemiBold.ttf') format('truetype'),
+        url('#{$path}Rubik-SemiBold.svg#Rubik-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-Regular.eot');
+    src: url('#{$path}Rubik-Regular.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-Regular.woff2') format('woff2'),
+        url('#{$path}Rubik-Regular.woff') format('woff'),
+        url('#{$path}Rubik-Regular.ttf') format('truetype'),
+        url('#{$path}Rubik-Regular.svg#Rubik-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('#{$path}Rubik-ExtraBoldItalic.eot');
+    src: url('#{$path}Rubik-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('#{$path}Rubik-ExtraBoldItalic.woff2') format('woff2'),
+        url('#{$path}Rubik-ExtraBoldItalic.woff') format('woff'),
+        url('#{$path}Rubik-ExtraBoldItalic.ttf') format('truetype'),
+        url('#{$path}Rubik-ExtraBoldItalic.svg#Rubik-ExtraBoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}

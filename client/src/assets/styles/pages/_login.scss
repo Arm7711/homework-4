@@ -1,0 +1,222 @@
+.form {
+    width: 400px;
+    height: fit-content;
+    background-color: white;
+    box-shadow: 0 2px 20px 1px rgba(0, 0, 0, .08);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 25px;
+    margin: 50px auto;
+    padding: 0 12px 20px 12px;
+    gap: 12px;
+    position: relative;
+    opacity: 0;
+    animation: anim009 0.5s 0.2s forwards;
+
+    @keyframes anim009 {
+        to {
+            opacity: 1;
+        }
+    }
+
+    .back {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        top: 5px;
+        left: -65px;
+        background-color: white;
+        box-shadow: 0 2px 20px 1px rgba(0, 0, 0, .08);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        cursor: pointer;
+        transform: translateY(-40px);
+        opacity: 0;
+        animation: anim008 0.5s 0.2s forwards;
+
+        @keyframes anim008 {
+            to {
+                transform: translateY(0px);
+                opacity: 1;
+            }
+        }
+
+        .back__icon {
+            fill: black;
+            width: 30px;
+            height: 30px;
+        }
+    }
+
+    .form__title {
+        font-size: 41px;
+        font-weight: 500;
+        margin: 50px 0 20px 0;
+    }
+
+    .form__field {
+        width: 100%;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: translateY(40px);
+        opacity: 0;
+        animation: anim003 0.5s 0.2s forwards;
+
+        @keyframes anim003 {
+            to {
+                transform: translateY(0px);
+                opacity: 1;
+            }
+        }
+
+        .login__input,
+        .register__input {
+            width: 90%;
+            height: 45px;
+            background-color: rgba(247, 247, 247, 0.6);
+            border-radius: 25px;
+            border: 1.3px solid rgb(200, 200, 200);
+            outline: none;
+            padding-left: 20px;
+            padding-right: 12px;
+
+            &:focus+.label,
+            &:not(:placeholder-shown)+.label {
+                top: -5px;
+                font-size: 13px;
+                color: rgb(95, 95, 95);
+                transform: translateY(0);
+                background-color: white;
+            }
+        }
+
+        .label {
+            font-size: 14px;
+            color: rgb(95, 95, 95);
+            position: absolute;
+            top: 14px;
+            left: 42px;
+            transition: all 0.4s;
+            text-transform: capitalize;
+            cursor: text;
+        }
+    }
+
+    .login__info {
+        width: 100%;
+        height: fit-content;
+        padding: 7px 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+
+        .info {
+            font-size: 14px;
+            color: rgb(99, 99, 99);
+        }
+
+        .info__register {
+            font-size: 14px;
+            color: black;
+            font-style: italic;
+            text-underline-offset: 4px;
+        }
+    }
+
+    .login__submit {
+        width: 90%;
+        height: 50px;
+        background-color: black;
+        border-radius: 25px;
+        color: white;
+        border: 1px solid transparent;
+        font-size: 15px;
+        font-weight: 500;
+        text-transform: uppercase;
+        // margin-top: 40px;
+    }
+}
+
+.pagination {
+    width: 200px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 25px;
+
+    .page__number {
+        background-color: rgb(230, 236, 241);
+        border-radius: 50%;
+        transition: all 0.7s;
+        cursor: pointer;
+
+        &>a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(161, 161, 161);
+            transition: all 0.7s;
+        }
+    }
+
+
+    .page__number.selected {
+        background-color: rgb(189, 189, 189);
+
+        &>a {
+            color: rgb(66, 66, 66);
+        }
+    }
+
+    .prev__button {
+        background-color: rgb(189, 189, 189);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: all 0.4s;
+
+        &:hover {
+            opacity: 0.5;
+        }
+
+        &>a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            transition: all 0.4s;
+        }
+    }
+
+    .next__button {
+        background-color: rgb(189, 189, 189);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: all 0.4s;
+
+        &:hover {
+            opacity: 0.5;
+        }
+
+        &>a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            transition: all 0.4s;
+        }
+    }
+}
