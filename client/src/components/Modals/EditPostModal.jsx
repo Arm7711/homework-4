@@ -65,7 +65,7 @@ export default function EditPostModal({ isActive, post, onClose, onUpdated }) {
                 <label className="label" htmlFor="tag__input">Tags (comma-separated)</label>
             </div>
 
-            <button className="button" onClick={handleUpdate}>Create</button>
+            <button className="button" onClick={handleUpdate}>Update</button>
             <button className="button" onClick={onClose}>Cancel</button>
         </Modal>
     );
